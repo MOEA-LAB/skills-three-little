@@ -1,0 +1,10 @@
+{
+  "host": "claude-code",
+  "command_name": "colleague-tyibsno",
+  "character": "colleague",
+  "slug": "tyibsno",
+  "version": "v1",
+  "source_skill_dir": "/home/dwl/dengweiliang/colleague-skill/skills/colleague/tyibsno",
+  "source_artifact": "SKILL.md",
+  "installed_at": "2026-04-25T12:47:13.374068+00:00"
+}

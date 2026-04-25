@@ -1,0 +1,10 @@
+{
+  "host": "codex",
+  "command_name": "colleague-d",
+  "character": "colleague",
+  "slug": "d",
+  "version": "v1",
+  "source_skill_dir": "skills/colleague/d",
+  "source_artifact": "SKILL.md",
+  "installed_at": "2026-04-25T12:32:58.045772+00:00"
+}

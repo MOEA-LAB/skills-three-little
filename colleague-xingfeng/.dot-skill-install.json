@@ -1,0 +1,10 @@
+{
+  "host": "codex",
+  "command_name": "colleague-xingfeng",
+  "character": "colleague",
+  "slug": "xingfeng",
+  "version": "v2",
+  "source_skill_dir": "skills/colleague/xingfeng",
+  "source_artifact": "SKILL.md",
+  "installed_at": "2026-04-25T12:56:43.014626+00:00"
+}
